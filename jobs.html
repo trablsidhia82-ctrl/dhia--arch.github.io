@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFinder - Offres d'emploi</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<nav class="navbar is-dark">
+    <div class="navbar-brand">
+        <a class="navbar-item" href="index.html">
+            <strong>JobFinder</strong>
+        </a>
+    </div>
+
+    <div class="navbar-menu is-active">
+        <div class="navbar-end">
+            <a class="navbar-item" href="index.html">Accueil</a>
+            <a class="navbar-item" href="#jobs">Offres</a>
+            <a class="navbar-item" href="#about">À propos</a>
+        </div>
+    </div>
+</nav>
+<section class="hero job-hero">
+    <div class="hero-body has-text-centered">
+        <h1 class="title">Trouvez votre prochain emploi</h1>
+        <p class="subtitle">
+            Découvrez les meilleures opportunités professionnelles.
+        </p>
+    </div>
+</section>
+<section class="section">
+    <div class="container">
+        <h2 class="title has-text-centered">Rechercher un emploi</h2>
+
+        <div class="box">
+            <form>
+                <div class="columns">
+                    <div class="column">
+                        <label class="label">Poste</label>
+                        <input class="input" type="text"
+                               placeholder="Exemple : Développeur Web">
+                    </div>
+
+                    <div class="column">
+                        <label class="label">Ville</label>
+                        <input class="input" type="text"
+                               placeholder="Exemple : Tunis">
+                    </div>
+
+                    <div class="column">
+                        <label class="label">Type de contrat</label>
+                        <div class="select is-fullwidth">
+                            <select>
+                                <option>Tous les contrats</option>
+                                <option>Stage</option>
+                                <option>Temps plein</option>
+                                <option>Temps partiel</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" class="button is-primary">
+                    Rechercher
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+<section id="jobs" class="section section-gray">
+    <div class="container">
+        <h2 class="title has-text-centered">Offres disponibles</h2>
+
+        <div class="columns is-multiline">
+
+            <div class="column is-half">
+                <div class="card job-card">
+                    <div class="card-content">
+                        <h3 class="title is-4">Développeur Web</h3>
+                        <p><strong>Entreprise :</strong> Tech Solutions</p>
+                        <p><strong>Ville :</strong> Tunis</p>
+                        <p><strong>Contrat :</strong> Stage</p>
+                        <p class="description">
+                            Développement de sites web avec HTML et CSS.
+                        </p>
+                        <a href="mailto:jobs@example.com"
+                           class="button is-primary">Postuler</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column is-half">
+                <div class="card job-card">
+                    <div class="card-content">
+                        <h3 class="title is-4">Développeur Python</h3>
+                        <p><strong>Entreprise :</strong> Digital Company</p>
+                        <p><strong>Ville :</strong> Sousse</p>
+                        <p><strong>Contrat :</strong> Temps plein</p>
+                        <p class="description">
+                            Développement d'applications avec Python.
+                        </p>
+                        <a href="mailto:jobs@example.com"
+                           class="button is-primary">Postuler</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column is-half">
+                <div class="card job-card">
+                    <div class="card-content">
+                        <h3 class="title is-4">Data Analyst</h3>
+                        <p><strong>Entreprise :</strong> Data Plus</p>
+                        <p><strong>Ville :</strong> Tunis</p>
+                        <p><strong>Contrat :</strong> Temps plein</p>
+                        <p class="description">
+                            Analyse des données et création de tableaux
+                            de bord avec Power BI.
+                        </p>
+                        <a href="mailto:jobs@example.com"
+                           class="button is-primary">Postuler</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column is-half">
+                <div class="card job-card">
+                    <div class="card-content">
+                        <h3 class="title is-4">Développeur Java</h3>
+                        <p><strong>Entreprise :</strong> Software Pro</p>
+                        <p><strong>Ville :</strong> Nabeul</p>
+                        <p><strong>Contrat :</strong> Stage</p>
+                        <p class="description">
+                            Développement d'applications Java.
+                        </p>
+                        <a href="mailto:jobs@example.com"
+                           class="button is-primary">Postuler</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column is-half">
+                <div class="card job-card">
+                    <div class="card-content">
+                        <h3 class="title is-4">UI/UX Designer</h3>
+                        <p><strong>Entreprise :</strong> Creative Studio</p>
+                        <p><strong>Ville :</strong> Sfax</p>
+                        <p><strong>Contrat :</strong> Temps partiel</p>
+                        <p class="description">
+                            Création et amélioration des interfaces utilisateur.
+                        </p>
+                        <a href="mailto:jobs@example.com"
+                           class="button is-primary">Postuler</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column is-half">
+                <div class="card job-card">
+                    <div class="card-content">
+                        <h3 class="title is-4">Administrateur BD</h3>
+                        <p><strong>Entreprise :</strong> IT Services</p>
+                        <p><strong>Ville :</strong> Tunis</p>
+                        <p><strong>Contrat :</strong> Temps plein</p>
+                        <p class="description">
+                            Gestion et administration des bases de données.
+                        </p>
+                        <a href="mailto:jobs@example.com"
+                           class="button is-primary">Postuler</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <div class="container has-text-centered">
+        <h2 class="title">À propos de JobFinder</h2>
+        <p>
+            JobFinder est une plateforme qui permet aux candidats
+            de découvrir différentes opportunités professionnelles.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer has-text-centered">
+    <p>© 2026 JobFinder - Tous droits réservés</p>
+    <a href="index.html">Retour au portfolio</a>
+</footer>
+
+</body>
+</html>

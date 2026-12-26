@@ -1,0 +1,146 @@
+
+
+body {
+    background-color: #EFECCA;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    padding: 10px 30px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+.hero-section {
+    background-color: #354B5E;
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero-section .title,
+.hero-section .subtitle {
+    color: white;
+}
+
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #354B5E;
+}
+
+.box {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.skill-card {
+    text-align: center;
+    font-weight: bold;
+    padding: 25px 10px;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: white;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    color: white;
+}
+
+.skill-card.html:hover {
+    background-color: #E44D26;
+}
+
+.skill-card.css:hover {
+    background-color: #1572B6;
+}
+
+.skill-card.java:hover {
+    background-color: #E76F00;
+}
+
+.skill-card.python:hover {
+    background-color: #3776AB;
+}
+
+.skill-card.sql:hover {
+    background-color: #00758F;
+}
+
+.skill-card.mongodb:hover {
+    background-color: #47A248;
+}
+
+.skill-card.powerbi:hover {
+    background-color: #F2C811;
+    color: #222;
+}
+
+.skill-card.git:hover {
+    background-color: #F05032;
+}
+
+.skill-card.docker:hover {
+    background-color: #2496ED;
+}
+
+.skill-card.grafana:hover {
+    background-color: #F46800;
+}
+
+.skill-card.elasticsearch:hover {
+    background-color: #FEC514;
+    color: #222;
+}
+
+.skill-card.logstash:hover {
+    background-color: #00A9E0;
+}
+
+.skill-card.kibana:hover {
+    background-color: #E8478B;
+}
+
+
+.project-card {
+    height: 100%;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+#contact .box p {
+    margin-bottom: 12px;
+}
+
+.footer {
+    background-color: #354B5E;
+    color: white;
+    padding: 25px;
+}
+
+.footer p {
+    color: white;
+}
+
+@media screen and (max-width: 768px) {
+    .hero-section {
+        padding: 60px 15px;
+    }
+
+    .navbar {
+        padding: 5px;
+    }
+}
